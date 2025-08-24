@@ -1,0 +1,24 @@
+{
+    "id": "7BC517AD",
+    "path": "~/ISCB45/pseudoBayes/pseudoBayes/tests/testthat/test-my_sum.R",
+    "project_path": "tests/testthat/test-my_sum.R",
+    "type": "r_source",
+    "hash": "359006652",
+    "contents": "",
+    "dirty": false,
+    "created": 1756030600830.0,
+    "source_on_save": false,
+    "relative_order": 7,
+    "properties": {
+        "cursorPosition": "1,18",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1756029718,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1756029718,
+    "read_only": false,
+    "read_only_alternatives": []
+}

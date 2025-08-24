@@ -1,0 +1,13 @@
+{
+    "dialog-state": {
+        "query": "pseudoBayes",
+        "path": "~/ISCB45/pseudoBayes/pseudoBayes",
+        "regex": false,
+        "caseSensitive": false,
+        "filePatterns": [],
+        "excludeFilePatterns": [],
+        "resultsCount": 3,
+        "errorCount": 0,
+        "replaceErrors": ""
+    }
+}

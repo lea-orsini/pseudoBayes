@@ -1,0 +1,25 @@
+{
+    "id": "80EFE91C",
+    "path": "~/ISCB45/pseudoBayes/pseudoBayes/examples/hello.R",
+    "project_path": "examples/hello.R",
+    "type": "r_source",
+    "hash": "1062583178",
+    "contents": "",
+    "dirty": false,
+    "created": 1756031118787.0,
+    "source_on_save": false,
+    "relative_order": 9,
+    "properties": {
+        "tempName": "Untitled1",
+        "cursorPosition": "1,2",
+        "scrollLine": "0"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1756031214,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1756031214555,
+    "read_only": false,
+    "read_only_alternatives": []
+}

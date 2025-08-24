@@ -1,0 +1,13 @@
+* installing *source* package 'pseudoBayes' ...
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Avis dans file.rename(instdir, final_instdir) :
+  impossible de renommer le fichier ‘C:/Users/chloe/OneDrive/Documents/ISCB45/pseudoBayes/pseudoBayes.Rcheck/00LOCK-pseudoBayes/00new/pseudoBayes' en ‘C:/Users/chloe/OneDrive/Documents/ISCB45/pseudoBayes/pseudoBayes.Rcheck/pseudoBayes', à cause de 'Accès refusé'
+ERROR:    moving to final location failed
+* removing 'C:/Users/chloe/OneDrive/Documents/ISCB45/pseudoBayes/pseudoBayes.Rcheck/pseudoBayes'

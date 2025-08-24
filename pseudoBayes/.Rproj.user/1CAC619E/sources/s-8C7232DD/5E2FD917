@@ -1,0 +1,25 @@
+{
+    "id": "5E2FD917",
+    "path": "~/ISCB45/pseudoBayes/pseudoBayes/R/my_sum.R",
+    "project_path": "R/my_sum.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1756031594401.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "tempName": "Untitled1",
+        "cursorPosition": "16,6",
+        "scrollLine": "5"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1756046414,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1756046414394,
+    "read_only": false,
+    "read_only_alternatives": []
+}
